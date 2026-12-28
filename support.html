@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Support — DealPulse for macOS</title>
+  <meta name="description" content="DealPulse support: how trending devices are ranked, active deal rules, price alerts, refresh settings, and how to get help.">
+  <link rel="icon" href="icon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="wrap">
+    <header class="site">
+      <a class="brand" href="index.html"><img src="icon.png" alt="DealPulse app icon">DealPulse</a>
+      <nav>
+        <a href="support.html">Support</a>
+        <a href="privacy.html">Privacy</a>
+      </nav>
+    </header>
+
+    <main class="doc">
+      <h1>Support</h1>
+      <p class="meta">DealPulse for macOS · Version 1.0</p>
+
+      <div class="callout">Need help or found a bug? Open an issue on the <a href="https://github.com/xgm541/dealpulse/issues">DealPulse issue tracker</a>. Please don’t include personal or payment information in public issues.</div>
+
+      <h2>Getting started</h2>
+      <p>When DealPulse opens, it refreshes its live sources and shows today’s top 12 trending tech devices in the sidebar. Select a device to see active deals. On first launch this can take a few seconds while the feeds are fetched.</p>
+
+      <h2>Frequently asked questions</h2>
+
+      <details open>
+        <summary>How are the trending devices chosen?</summary>
+        <p>DealPulse combines live signals: Wikipedia pageviews from the latest finalized daily top 1000, Google Trends daily US searches, mentions across ten technology news feeds, and relevant deal mentions from Slickdeals and DealNews. Headline mentions and deal buzz carry more weight than passing summary mentions.</p>
+      </details>
+
+      <details>
+        <summary>Why are MacBook Air and MacBook Pro always shown?</summary>
+        <p>MacBooks are core to DealPulse, so MacBook Air and MacBook Pro are guaranteed a place in the daily top 12. Other devices, including MacBook Neo, earn their spots from that day’s signals.</p>
+      </details>
+
+      <details>
+        <summary>Why don’t I see very old deals?</summary>
+        <p>DealPulse only shows active listings. Listings posted more than 14 days ago are hidden, as are DealNews offers whose expiry time has passed. Accessory listings such as cases, chargers, cables, docks, and console covers are filtered out for device queries. The line under each deal list reports how many listings were filtered out.</p>
+      </details>
+
+      <details>
+        <summary>Where do the deals come from?</summary>
+        <p>Deal results combine Slickdeals title search results with relevant items from DealNews’ electronics feed. “View Deal” opens the original listing page in your browser. DealPulse does not process purchases or guarantee prices, stock, or coupon codes — always confirm on the listing before buying.</p>
+      </details>
+
+      <details>
+        <summary>How do price alerts work?</summary>
+        <p>Create an alert from a device page, a deal card, the search page, or the Alerts screen. You can set an optional target price and an optional keyword filter. When the alert is created, and on every refresh, DealPulse checks active matching deals. New matches appear in Triggered Deals and trigger an in-app banner, plus a macOS notification if notifications are allowed.</p>
+      </details>
+
+      <details>
+        <summary>I’m not receiving alerts — what should I check?</summary>
+        <p>First check that the alert is switched on in Price Alerts. Then check <strong>System Settings › Notifications › DealPulse</strong> and allow notifications. If “Send system notifications” is off in DealPulse Settings, turn it on (in-app banners still work even when system notifications are off). Alerts are evaluated when DealPulse refreshes; you can also choose Check Now from the alert’s ••• menu.</p>
+      </details>
+
+      <details>
+        <summary>Why is there no deal for an item I searched for?</summary>
+        <p>DealPulse only searches public deal feeds and shows active listings from the last 14 days. Niche products simply may not have a current listing. You can still create an alert and DealPulse will notify you when a fresh match appears, or use the “keep hunting on” links to search Slickdeals, eBay, Amazon, Best Buy, or Google Shopping directly.</p>
+      </details>
+
+      <details>
+        <summary>How does automatic refresh work?</summary>
+        <p>Choose an interval in DealPulse Settings: 15 minutes, 30 minutes, every hour, every 3 hours, or every 6 hours. Each refresh updates the daily trends, the current deal list, and all active alerts. Refreshes run while DealPulse is open. Turn on “Launch at login” to keep it running after you sign in.</p>
+      </details>
+
+      <details>
+        <summary>Does DealPulse collect my data?</summary>
+        <p>No. There are no accounts, analytics, ads, or tracking. Alerts and settings stay on your Mac. The app requests public content from third-party feeds over HTTPS. See the <a href="privacy.html">Privacy Policy</a> for details.</p>
+      </details>
+
+      <details>
+        <summary>Why do some deals show a coupon code?</summary>
+        <p>When a listing mentions a promo or coupon code, DealPulse shows it beside the price. Click the code chip to copy it, then apply it on the retailer’s site at checkout. Codes can expire or have restrictions.</p>
+      </details>
+
+      <h2>Troubleshooting</h2>
+      <ul>
+        <li><strong>Live sources unavailable:</strong> Check your internet connection, then press the refresh button in the toolbar (⌘R). DealPulse keeps the last saved snapshot; a starter list appears only if no source could ever be reached.</li>
+        <li><strong>A source failed:</strong> Open Settings › Live Data Sources to see which feed failed. Other sources continue to work automatically.</li>
+        <li><strong>An alert needs approval:</strong> If “Launch at login” needs approval, open System Settings › General › Login Items and enable DealPulse.</li>
+      </ul>
+
+      <h2>Contact</h2>
+      <p>For bug reports, feature requests, or App Store support, use the <a href="https://github.com/xgm541/dealpulse/issues">issue tracker</a>. When reporting a problem, include your macOS version, app version, and what you were doing when it happened — but never include passwords, payment details, or other sensitive information.</p>
+    </main>
+
+    <footer class="site">
+      <span>© 2026 Marcin Bielen. DealPulse for macOS.</span>
+      <span><a href="privacy.html">Privacy Policy</a> · <a href="support.html">Support</a></span>
+    </footer>
+  </div>
+</body>
+</html>
